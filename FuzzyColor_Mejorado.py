@@ -176,7 +176,7 @@ def main():
     height, width = hsv.shape[:2]
     output_img = np.zeros_like(img)
     
-    # Mapa de colores para pintar la salida
+    # Mapa de colores
     color_map = {
         "RED": (0, 0, 255),
         "ORA": (0, 165, 255),
