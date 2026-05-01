@@ -327,7 +327,7 @@ def main():
     # image_filename = "../cvImages/pump.jpg"
     # image_filename = "../cvImages/cc.jpg"
     # image_filename = "../cvImages/Colorwheel.png"
-    image_filename = "../cvImages/color_chart.png"
+    image_filename = "../sbr/cvImages/color_chart.png"
     # image_filename = "../cvImages/color_chart_2.png"
     # image_filename = "../cvImages/colorTest1.jpg"
        
